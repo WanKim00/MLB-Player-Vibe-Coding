@@ -1,0 +1,271 @@
+.favorites-page {
+  flex: 1;
+  background: var(--color-bg);
+}
+
+.favorite {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.25rem var(--space-page) 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.1rem;
+}
+
+.favorite-empty {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 2rem;
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+}
+
+/* —— Card —— */
+.player-card {
+  background: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  padding: 0.85rem 0.9rem 1rem;
+  width: 100%;
+  min-height: 430px;
+  box-shadow: var(--shadow-card);
+}
+
+.player-card .info {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  padding-bottom: 0.75rem;
+  margin-bottom: 0.35rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.player-card .img {
+  border-radius: 12px;
+  width: 82px;
+  height: 98px;
+  object-fit: cover;
+  object-position: center 18%;
+  flex-shrink: 0;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg);
+}
+
+.player_name_positon_following {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  gap: 0.45rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.favorite-player-name {
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin: 0;
+  color: var(--color-text);
+  line-height: 1.25;
+}
+
+.player-position {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.player-following-box {
+  background-color: #ffffff;
+  border: 1px solid #3d85c6;
+  margin-left: 0;
+  width: 108px;
+  height: 34px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.player-following-box:hover {
+  background-color: #f0f7ff;
+}
+
+.player-following-text {
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: #3d85c6;
+  margin: 0;
+}
+
+.player-follow-box {
+  width: 108px;
+  height: 34px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  background-color: #3d85c6;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.player-follow-box:hover {
+  background-color: #2f6a9d;
+}
+
+.player-follow-text {
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: #fff;
+  margin: 0;
+}
+
+.favorite-loading {
+  grid-column: 1 / -1;
+  padding: 2rem;
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+/* —— Ranking —— */
+.player-card .Ranking {
+  width: 100%;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--color-text);
+  margin: 0.5rem 0 0.45rem;
+}
+
+.Ranking-components {
+  width: 100%;
+  display: flex;
+  gap: 0.45rem;
+}
+
+.Ranking-component {
+  flex: 1;
+  min-width: 0;
+  height: 58px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  gap: 0.2rem;
+}
+
+.Ranking-component .line {
+  display: none;
+}
+
+.Ranking-text {
+  font-weight: 600;
+  font-size: 0.72rem;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.9);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.Ranking-component .Ranking-text:last-child {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #fff;
+}
+
+/* —— Recent game row —— */
+.RecentGameResult {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.35rem;
+  margin-bottom: 0.35rem;
+}
+
+.RecentGameResult .Ranking {
+  width: auto;
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.match {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.match-logo {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.versus {
+  margin: 0;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--color-text-subtle);
+  text-transform: uppercase;
+}
+
+.seasonData {
+  margin-top: 0.25rem;
+}
+
+.player-card .seasonData > .Ranking {
+  margin-bottom: 0.35rem;
+}
+
+/* —— Stats tables inside card —— */
+.player-card .RecentGame {
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+}
+
+.player-card .RecentGame-table {
+  width: 100%;
+  font-size: 0.78rem;
+  border-collapse: collapse;
+}
+
+.player-card .RecentGame-table th {
+  padding: 0.4rem 0.25rem;
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  border-bottom: 1px solid var(--color-border);
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.player-card .RecentGame-table td {
+  padding: 0.4rem 0.25rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text);
+}
+
+@media (max-width: 680px) {
+  .favorite {
+    grid-template-columns: 1fr;
+  }
+}

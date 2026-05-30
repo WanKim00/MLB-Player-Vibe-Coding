@@ -1,0 +1,551 @@
+/* —— Overlay —— */
+.team-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  z-index: 9999;
+  padding: 1.5rem 1rem;
+  overflow-y: auto;
+}
+
+.team-modal {
+  width: 100%;
+  max-width: 720px;
+  margin: auto;
+  background: #f8fafc;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  box-shadow:
+    0 0 0 1px rgba(15, 23, 42, 0.06),
+    0 24px 48px rgba(15, 23, 42, 0.16);
+  color: #0f172a;
+}
+
+.team-modal-close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 3;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  color: #475569;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.12);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.team-modal-close-btn:hover {
+  background: #fff;
+  color: #0f172a;
+  transform: scale(1.05);
+}
+
+/* —— Hero —— */
+.team-modal-hero {
+  position: relative;
+  padding: 1.5rem 1.5rem 1.35rem;
+  overflow: hidden;
+}
+
+.team-modal-hero-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    var(--team-primary, #1e3a5f) 0%,
+    color-mix(in srgb, var(--team-primary, #1e3a5f) 55%, var(--team-secondary, #2563eb)) 45%,
+    var(--team-secondary, #2563eb) 100%
+  );
+}
+
+.team-modal-hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at 85% 20%,
+    rgba(255, 255, 255, 0.18) 0%,
+    transparent 55%
+  );
+}
+
+.team-modal-hero-inner {
+  position: relative;
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+}
+
+.team-modal-logo-wrap {
+  flex-shrink: 0;
+  width: 96px;
+  height: 96px;
+  padding: 0.85rem;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.team-modal-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.team-modal-hero-content {
+  flex: 1;
+  min-width: 0;
+  padding-right: 2rem;
+  color: #fff;
+}
+
+.team-modal-eyebrow {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 0.35rem;
+}
+
+.team-modal-title {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  color: #fff;
+}
+
+.team-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin-bottom: 0.85rem;
+}
+
+.team-stat-card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 12px;
+  padding: 0.5rem 0.65rem;
+}
+
+.team-stat-label {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.65);
+  margin-bottom: 0.15rem;
+}
+
+.team-stat-value {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #fff;
+  line-height: 1.35;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.team-ticket-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.45rem 0.9rem;
+  background: #fff;
+  color: var(--team-primary, #1d4ed8);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 999px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.team-ticket-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+/* —— Body —— */
+.team-modal-body {
+  padding: 1rem 1.25rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.team-modal-section {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1rem 1.1rem;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+}
+
+/* —— Shared section header —— */
+.team-modal .team-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.team-modal .team-section-head h3,
+.team-modal .team-roster-title {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+}
+
+.team-modal .team-section-count {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #64748b;
+  background: #f1f5f9;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.team-modal .team-empty-state {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #94a3b8;
+  text-align: center;
+  padding: 1.25rem 0;
+}
+
+/* —— Schedule list —— */
+.team-modal .team-game-summary {
+  margin: 0;
+}
+
+.team-modal .schedule-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.team-modal .schedule-card {
+  display: grid;
+  grid-template-columns: 52px 1fr auto;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 0.75rem;
+  background: #f8fafc;
+  border-radius: 12px;
+  transition: background 0.15s ease;
+}
+
+.team-modal .schedule-card:hover {
+  background: #f1f5f9;
+}
+
+.team-modal .schedule-card-date {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.2;
+}
+
+.team-modal .schedule-weekday {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #94a3b8;
+}
+
+.team-modal .schedule-month-day {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.team-modal .schedule-card-main {
+  min-width: 0;
+}
+
+.team-modal .schedule-matchup {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.team-modal .schedule-logo {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.team-modal .schedule-opponent-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.team-modal .schedule-prefix {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #94a3b8;
+  flex-shrink: 0;
+}
+
+.team-modal .schedule-opponent {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #0f172a;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.team-modal .schedule-venue {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: #94a3b8;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.team-modal .schedule-card-result {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.25rem;
+  flex-shrink: 0;
+}
+
+.team-modal .schedule-score {
+  font-size: 1rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+}
+
+.team-modal .schedule-time {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.team-modal .schedule-pill {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 0.15rem 0.45rem;
+  border-radius: 999px;
+}
+
+.team-modal .schedule-pill--final {
+  background: #e2e8f0;
+  color: #475569;
+}
+
+.team-modal .schedule-pill--upcoming {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+/* —— Roster list —— */
+.team-modal .team-roster-container {
+  margin: 0;
+}
+
+.team-modal .roster-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.team-modal .roster-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.team-modal .roster-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.team-modal .roster-row:first-child {
+  padding-top: 0;
+}
+
+.team-modal .roster-player {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.team-modal .roster-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #f1f5f9;
+  flex-shrink: 0;
+}
+
+.team-modal .roster-player-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.team-modal .roster-name {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #0f172a;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.team-modal .roster-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.team-modal .roster-pos {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 0.1rem 0.35rem;
+  background: #eff6ff;
+  color: #2563eb;
+  border-radius: 4px;
+}
+
+.team-modal .roster-num {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #94a3b8;
+}
+
+.team-modal .roster-stats {
+  display: flex;
+  gap: 0.65rem;
+  flex-shrink: 0;
+}
+
+.team-modal .roster-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.1rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #334155;
+  font-variant-numeric: tabular-nums;
+  min-width: 2.25rem;
+}
+
+.team-modal .roster-stat em {
+  font-style: normal;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #94a3b8;
+}
+
+@media (max-width: 560px) {
+  .team-modal-overlay {
+    padding: 0;
+    align-items: flex-end;
+  }
+
+  .team-modal {
+    max-height: 94vh;
+    overflow-y: auto;
+    border-radius: 20px 20px 0 0;
+  }
+
+  .team-modal-hero-inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .team-modal-hero-content {
+    padding-right: 0;
+    width: 100%;
+  }
+
+  .team-stat-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .team-modal-body {
+    padding: 0.85rem 1rem 1.25rem;
+  }
+
+  .team-modal .schedule-card {
+    grid-template-columns: 44px 1fr;
+    grid-template-rows: auto auto;
+  }
+
+  .team-modal .schedule-card-result {
+    grid-column: 2;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.5rem;
+  }
+
+  .team-modal .roster-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .team-modal .roster-stats {
+    width: 100%;
+    justify-content: flex-start;
+    padding-left: calc(40px + 0.65rem);
+  }
+}

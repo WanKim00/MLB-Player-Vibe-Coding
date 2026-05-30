@@ -1,0 +1,179 @@
+.homepage {
+  flex: 1;
+  background: var(--color-bg);
+}
+
+/* Scores — flush under navbar */
+.dashboard-scores--flush {
+  margin: 0;
+  padding: 0;
+}
+
+.dashboard-scores--flush .score-board {
+  border-radius: 0;
+  border-left: none;
+  border-right: none;
+  border-top: none;
+  box-shadow: none;
+  background: var(--color-scores-bg);
+  border-bottom: 1px solid var(--color-scores-border);
+}
+
+.dashboard-scores--flush .loading {
+  margin: 0;
+  padding: 0.6rem var(--space-page);
+  background: var(--color-scores-bg);
+  border-bottom: 1px solid var(--color-scores-border);
+}
+
+/* Compact intro below scores */
+.dashboard-intro {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0.55rem var(--space-page) 1rem;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg);
+}
+
+.dashboard-title {
+  margin: 0 0 0.15rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.dashboard-subtitle {
+  margin: 0;
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: var(--color-text-subtle);
+  line-height: 1.45;
+  max-width: 52ch;
+}
+
+.dashboard-shell {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 1.15rem var(--space-page) 2.5rem;
+}
+
+/* Bento grid */
+.dashboard-bento {
+  display: grid;
+  grid-template-columns: minmax(260px, 1fr) minmax(320px, 1.6fr) minmax(240px, 0.9fr);
+  gap: 1.15rem;
+  align-items: start;
+}
+
+.dashboard-bento__standings,
+.dashboard-bento__main,
+.dashboard-bento__leaders {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  min-width: 0;
+}
+
+.dashboard-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.15rem 1.25rem;
+  box-shadow: var(--shadow-card);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.dashboard-card:hover {
+  border-color: var(--color-border-strong);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+}
+
+.dashboard-card--news {
+  flex: 1;
+  min-height: 280px;
+}
+
+.dashboard-card--compact {
+  padding: 1rem 1.1rem;
+}
+
+.homepage .dashboard-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.homepage .dashboard-section-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+}
+
+.homepage .dashboard-section-badge {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.25rem 0.55rem;
+  border-radius: 999px;
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+  letter-spacing: 0.02em;
+}
+
+.homepage .dashboard-loading {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  margin: 0;
+  padding: 1rem 0;
+}
+
+@media (max-width: 1100px) {
+  .dashboard-bento {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      'main main'
+      'standings leaders';
+  }
+
+  .dashboard-bento__main {
+    grid-area: main;
+  }
+
+  .dashboard-bento__standings {
+    grid-area: standings;
+  }
+
+  .dashboard-bento__leaders {
+    grid-area: leaders;
+  }
+}
+
+@media (max-width: 720px) {
+  .dashboard-bento {
+    grid-template-columns: 1fr;
+    grid-template-areas: unset;
+  }
+
+  .dashboard-bento__standings,
+  .dashboard-bento__main,
+  .dashboard-bento__leaders {
+    grid-area: unset;
+  }
+
+  .dashboard-card {
+    padding: 1rem;
+  }
+
+  .matches {
+    padding: 0.4rem 0.75rem;
+  }
+
+  .result-contatiner {
+    min-width: 100px;
+  }
+}
