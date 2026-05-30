@@ -2,7 +2,7 @@ import { Link, useNavigate, useLocation } from 'react-router-dom';
 import '../css/NavBar.css';
 import { FaRegUserCircle } from 'react-icons/fa';
 import { useState } from 'react';
-import Login from './LogIn.jsx';
+import Login from './Login.jsx';
 import { useLoginContext } from '../contexts/LoginContext.jsx';
 import MyPlayerLogo from './MyPlayerLogo.jsx';
 
