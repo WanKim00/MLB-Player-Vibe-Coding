@@ -2,7 +2,7 @@
 An improved and expanded version of [MLB-Player-Performance-Analytics](https://github.com/WanKim00/MLB-Player-Performance-Analytics), rebuilt with **Cursor Vibe Coding**.  
 The original MLB Stats API + Firebase favorites structure is preserved, with an overall UI/UX and usability refresh.
 
-**Live repo:** [github.com/WanKim00/MLB-Player-Vibe-Coding](https://github.com/WanKim00/MLB-Player-Vibe-Coding)
+**Live repo:** [github.com/WanKim00/MLB-Player-Vibe-Coding]([https://github.com/WanKim00/MLB-Player-Vibe-Coding](https://main.d3r57uwiu58ubp.amplifyapp.com))
 
 ## Screenshots
 
